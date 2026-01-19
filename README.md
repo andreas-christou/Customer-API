@@ -23,6 +23,7 @@ Backend API for loading, validating and serving customer data.
 ## Run locally
 ```bash
 uvicorn main:app --reload
+```
 
 ## Run with Docker
 docker compose up --build
@@ -44,3 +45,7 @@ python-customer-api/
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
+
+## Notes
+This project demonstrates a complete data pipeline:
+Excel → Validation → PostgreSQL → REST API.
