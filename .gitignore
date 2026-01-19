@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Docker
+*.log
+
+# Data files
+Customers.xlsx
+Customers_with_status.xlsx
+
+# IDE
+.vscode/
